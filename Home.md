@@ -18,6 +18,7 @@
 | --- | --- |
 | 🗓️ **Data prevista para entrega** | _a definir_ |
 | 🟡 **Status do documento** | Em planejamento — Sprint 1 inicia na próxima semana |
+| 🧩 **Case de validação (Sprint 1)** | **Lógica de Programação** |
 
 ## Links rápidos
 
@@ -80,7 +81,7 @@ A solução deve ser validada em pelo menos um contexto real (case de validaçã
 
 > Última atualização: Sprint 0 (Planejamento) — Set/2026
 
-- Escopo aberto quanto ao domínio de aplicação (tecnologia, ENEM, redação, culinária, idiomas etc.), a ser escolhido pela equipe.
+- **Case de validação escolhido para a Sprint 1: Lógica de Programação** (variáveis, operadores, condicionais, loops, funções, listas, resolução de problemas).
 - PLN é praticamente obrigatório: interpretação de perguntas, avaliação de respostas/desempenho, geração de feedback e/ou tradução de comandos em linguagem natural para chamadas de API.
 - Decisão de arquitetura de IA em aberto: API externa vs. modelo local/leve vs. híbrido.
 - Pontos a alinhar com o Fábio (parceiro GSW): funcionamento offline, nível de liberdade da solução, case de validação escolhido.
