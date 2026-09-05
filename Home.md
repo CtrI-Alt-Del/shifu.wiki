@@ -1,4 +1,4 @@
-# Bem-vindo ao espaço do Projeto Shifu da equipe Ctrl Alt Del!
+# 🎓 Bem-vindo ao Projeto Shifu
 
 - Aqui na página inicial você terá uma visão ampla de todo o projeto e seu andamento.
 - Acesse as seções abaixo para os registros detalhados:
