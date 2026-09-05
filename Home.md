@@ -16,7 +16,9 @@
 
 | | |
 | --- | --- |
-| 🗓️ **Data prevista para entrega** | _a definir_ |
+| 🗓️ **Sprint 1** | 07/09 - 27/09 |
+| 🗓️ **Sprint 2** | 05/10 - 25/10 |
+| 🗓️ **Sprint 3** | 02/11 - 22/11 |
 | 🟡 **Status do documento** | Em planejamento — Sprint 1 inicia na próxima semana |
 | 🧩 **Case de validação (Sprint 1)** | **Lógica de Programação** |
 
@@ -26,18 +28,6 @@
 | --- | --- |
 | 🎨 **Designs** | _a definir_ |
 | 🗃️ **Backlog (Jira)** | _a definir_ |
-| 💻 **Repositórios** | https://github.com/CtrI-Alt-Del |
-
----
-
-## Status
-
-**Planejamento — Sprint 1 ainda não iniciada**
-
-| Sprint | Período | Status |
-| --- | --- | --- |
-| Planejamento | Set/2026 | 🟡 Em andamento |
-| Sprint 1 | A definir | ⚪ Não iniciada |
 
 ---
 
@@ -45,7 +35,7 @@
 
 Desenvolver um **Coach Inteligente Gamificado** — um mentor adaptativo que acompanha o usuário desde a identificação do seu ponto de partida até a evolução dentro de uma habilidade escolhida, utilizando estratégias de Processamento de Linguagem Natural (PLN) e Inteligência Artificial de forma consciente, considerando limites de uso e disponibilidade da IA.
 
-A solução deve ser validada em pelo menos um contexto real (case de validação), mas o núcleo do produto deve ser adaptável a outros domínios sem reconstrução completa.
+A solução será validada em pelo menos um contexto real (case de validação), mas o núcleo do produto deve ser adaptável a outros domínios sem reconstrução completa.
 
 ## 🤔 Premissas
 
@@ -55,12 +45,11 @@ A solução deve ser validada em pelo menos um contexto real (case de validaçã
 - É obrigatório registrar/controlar o consumo de IA (chamadas e, quando disponível, tokens).
 - RAG, embeddings, banco vetorial, múltiplos agentes e modelos próprios não são obrigatórios para o MVP.
 
-## ⚠️ Fora do escopo (a validar com o parceiro)
+## ⚠️ Fora do escopo 
 
 - Ranking e competição entre usuários
 - Grupos, comunidades e funcionalidades sociais avançadas
 - Loja de recompensas / recompensas externas
-- Múltiplos cases de validação completos no mesmo MVP
 - Chat genérico (o mentor deve permanecer contextual à competência/atividade atual)
 
 ---

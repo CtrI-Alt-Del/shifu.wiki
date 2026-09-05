@@ -21,9 +21,8 @@ Case de validação da Sprint 1: **Lógica de Programação**.
 | 11 | Resources de Apoio | Conteúdos de apoio em Markdown vinculados a competências | ⚪ A refinar |
 | 12 | Conclusão de Experiência e Histórico | Resumo de evolução (antes/depois), continuidade e histórico de skills concluídas | ⚪ A refinar |
 | 13 | Governança e Resiliência de IA | Controle/registro de consumo (chamadas e tokens), estratégia de redução de custo, comportamento do sistema quando a IA está indisponível | ⚪ A refinar |
-| 14 | Segurança e Gestão de Segredos | Gestão de chaves e credenciais fora do código-fonte | ⚪ A refinar |
-| 15 | Documentação e Entregáveis | Manual de instalação, manual do usuário, documentação da API, modelagem do banco de dados | ⚪ A refinar |
-| 16 | Arquitetura e Infraestrutura | Definição de stack, persistência, hospedagem e decisão IA local vs. API externa | ⚪ Em decisão |
+| 14 | Documentação e Entregáveis | Manual de instalação, manual do usuário, documentação da API, modelagem do banco de dados | ⚪ A refinar |
+| 15 | Arquitetura e Infraestrutura | Definição de stack, persistência, hospedagem e decisão IA local vs. API externa | ⚪ Em decisão |
 
 ## Candidatos a escopo da Sprint 1
 
